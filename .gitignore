@@ -1,0 +1,13 @@
+# 运行产物
+last-run.log
+*.bak
+
+# ffmpeg 自动下载的二进制（太大，不入库）
+tools/ffmpeg.exe
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+# 本机运行配置（路径/主题等，不入库）
+config.ini
